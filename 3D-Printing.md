@@ -9,6 +9,5 @@ The basic equipment needed includes:
 
 We are using:
 
-    1. [Ultimaker 2](https://ultimaker.com/) which is a[fused deposition style printer](https://en.wikipedia.org/wiki/Fused_deposition_modeling) with PLA material
-    2. [Form 1](http://formlabs.com/)
-      * A desktop [sterolithographic printer](https://en.wikipedia.org/wiki/Stereolithography)
+* [Ultimaker 2](https://ultimaker.com) which is a[fused deposition style printer](https://en.wikipedia.org/wiki/Fused_deposition_modeling) with PLA material
+* [Form 1](http://formlabs.com/), a desktop [sterolithographic printer](https://en.wikipedia.org/wiki/Stereolithography)
