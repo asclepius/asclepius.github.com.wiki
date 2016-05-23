@@ -1,5 +1,15 @@
 ## Getting Stared with Orthopaedic 3D Printing
+
+The cost of equipment varies a lot from a few hundred dollars to a few hundred thousand dollars to get started.  Your local engineering department may be able to help you with simple prints.  
+
+Recent interest has caused a boom in low cost technology allowing easy access to your own equipment.  However, this will require maintenance and repair knowledge which can take more time than expected.
+
+We have found it is possible to have models ready in around a 24 huor turnaround time provided the user have the experience necessary, and there are no catastrophic failures as it prints overnight!
+
 ---
+
+### The Equipment
+
 The basic equipment needed includes:
 
 1. 3D Printer
