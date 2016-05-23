@@ -1,7 +1,3 @@
-# Simple Inexpensive Rapid Prototyping in Orthopaedic Surgery
-
-## Equipment Needed
-
 1. 3D Printer
 2. Some printing material
 3. Software to modify and prepare data
