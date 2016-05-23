@@ -47,7 +47,7 @@ Before going any further you should spend some time getting familiar with whatev
 1. Obtain DICOM data
   * Our medical imaging department can provide anonymized DICOM data on CD or a USB stick if you can provide one.  Take care to obtain consent where appropriate and store the data in a secure location.  If the staff are available this take 5-10 minutes.
 2. Format the data
-  1. Segment the data
+  1. [[Segment]] the data
     * This involves using 3D Slicer, or something similar, to define what needs printing
   2. Export it as a temporary STL file
   3. Further process with MeshLab
